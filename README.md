@@ -96,17 +96,25 @@ Cybersecurity learner | Aspiring Penetration Tester
 ```
 ---
 
-### >_ GITHUB STATISTICS
+
+## >_ GITHUB STATISTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0xV1RU&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=00FF66&ring_color=00FF66&include_all_commits=true" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xV1RU&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00BFFF&text_color=C9D1D9&ring_color=00FF9C" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xV1RU&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&langs_count=8" alt="Top Languages"/>
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=0xV1RU&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=00BFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 
-<img src="https://streak-stats.demolab.com?user=0xV1RU&theme=transparent&hide_border=true&ring=00FF66&fire=00FF66&currStreakLabel=FFFFFF&sideLabels=AAAAAA&dates=777777" width="100%" alt="GitHub Streak"/>
+  <br><br>
+
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xV1RU&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&langs_count=8" />
+
+  <br><br>
+
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=0xV1RU&bg_color=0D1117&color=00FF9C&line=00BFFF&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
+
 
 
 ### >_ CONTRIBUTION GRAPH
