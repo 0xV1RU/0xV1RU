@@ -37,26 +37,6 @@
 
 ---
 
-### >_ WHOAMI
-
-```bash
-root@0xV1RU:~$ whoami
-
-Cybersecurity learner | Aspiring Penetration Tester
-
-```
-
-- 🔐 Exploring the world of **Cybersecurity & Ethical Hacking**
-- 🎯 Focused on **Web Application Security & Penetration Testing**
-- 🕵️ Learning **Active Directory & Red Team Operations**
-- 🐧 Daily driver: **Kali Linux**
-- 🧪 Practicing through **TryHackMe, Hack The Box & CTFs**
-- 📚 Learning something new every day.
-
----
-
-### >_ TECH STACK
-
 <div align="center">
 
 **OPERATING SYSTEMS**
