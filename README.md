@@ -42,8 +42,7 @@
 **OPERATING SYSTEMS**
 
 <img src="https://skillicons.dev/icons?i=linux,kali,windows&theme=dark" />
-**SECURITY TOOLS**
-<img src="https://skillicons.dev/icons?i=bash,python,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=bash,python,git,github,vscode,nmap,burpsuite&theme=dark" />
 
 </div>
 
