@@ -16,16 +16,8 @@
 
 <br/>
 
-```text
-   ╔══════════════════════════════════════════════╗
-   ║                                              ║
-   ║       USER      : 0xV1RU                     ║
-   ║       ROLE      : CYBERSECURITY ENTHUSIAST   ║
-   ║       FOCUS     : OFFENSIVE SECURITY         ║
-   ║       STATUS    : ALWAYS LEARNING            ║
-   ║                                              ║
-   ╚══════════════════════════════════════════════╝
-```
+<img width="2014" height="781" alt="image" src="https://github.com/user-attachments/assets/488d7f8d-e3a9-451b-8d5e-1aae3b330321" />
+
 
 #### `THINK LIKE AN ATTACKER. SECURE LIKE A DEFENDER.`
 
