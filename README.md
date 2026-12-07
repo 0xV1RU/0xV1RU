@@ -36,16 +36,6 @@
 </div>
 
 ---
-
-<div align="center">
-
-**OPERATING SYSTEMS**
-
-<img src="https://skillicons.dev/icons?i=linux,kali,windows&theme=dark" />
-<img src="https://skillicons.dev/icons?i=bash,python,git,github,vscode,nmap,burpsuite&theme=dark" />
-
-</div>
-
 ### Tools I Work With
 
 ![Nmap](https://img.shields.io/badge/Nmap-111111?style=flat-square&logo=linux&logoColor=white)
@@ -58,22 +48,6 @@
 ![Responder](https://img.shields.io/badge/Responder-111111?style=flat-square&logo=linux&logoColor=white)
 
 ---
-
-### >_ CURRENT OPERATIONS
-
-```text
-[ IN PROGRESS ]
-
-[+] Web Application Penetration Testing
-[+] Active Directory Security
-[+] Linux Privilege Escalation
-[+] Network Enumeration
-[+] Python Security Automation
-[+] Red Team Methodology
-```
----
-
-
 ## >_ GITHUB STATISTICS
 
 <div align="center">
@@ -84,11 +58,6 @@
 
   <br><br>
 
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xV1RU&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&langs_count=8" />
-
-  <br><br>
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=0xV1RU&bg_color=0D1117&color=00FF9C&line=00BFFF&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
