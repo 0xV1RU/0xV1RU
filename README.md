@@ -48,47 +48,6 @@
 ![Responder](https://img.shields.io/badge/Responder-111111?style=flat-square&logo=linux&logoColor=white)
 
 ---
-## >_ GITHUB STATISTICS
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xV1RU&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00BFFF&text_color=C9D1D9&ring_color=00FF9C" />
-
-  <br><br>
-
-
-</div>
-
-
-
-### >_ CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xV1RU&bg_color=000000&color=FFFFFF&line=00FF66&point=FFFFFF&area=true&area_color=00FF66&hide_border=true" width="100%" alt="Contribution Graph"/>
-
-</div>
-
----
-
-### >_ CONNECT
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-0xV1RU-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xV1RU)
-
-<br/>
-
-```text
-root@0xV1RU:~$ exit
-
-Connection closed.
-But the mission continues...
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%" alt="Footer"/>
-
-**`0xV1RU`** // Stay curious. Stay anonymous.
 
 </div>
 
