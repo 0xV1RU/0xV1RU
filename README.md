@@ -54,8 +54,6 @@
 
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=0xV1RU&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00BFFF&text_color=C9D1D9&ring_color=00FF9C" />
 
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=0xV1RU&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=00BFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
-
   <br><br>
 
 
